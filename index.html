@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lampu On Off</title>
+<style>
+    body {
+        text-align: center;
+        font-family: Arial;
+        margin-top: 50px;
+    }
+    img {
+        width: 200px;
+        cursor: pointer;
+    }
+</style>
+</head>
+<body>
+
+<h2>Klik Lampunya</h2>
+
+<img id="lamp" src="https://www.w3schools.com/js/pic_bulboff.gif">
+
+<script>
+    const lamp = document.getElementById("lamp");
+    let isOn = false;
+
+    lamp.onclick = function () {
+        if (isOn) {
+            lamp.src = "https://www.w3schools.com/js/pic_bulboff.gif";
+            isOn = false;
+        } else {
+            lamp.src = "https://www.w3schools.com/js/pic_bulbon.gif";
+            isOn = true;
+        }
+    };
+</script>
+
+</body>
+</html>
